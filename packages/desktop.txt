@@ -1,0 +1,8 @@
+# MetaOS desktop packages
+cosmic-session
+cosmic-greeter
+plasma-desktop
+sddm
+pipewire
+wireplumber
+firefox

@@ -1,0 +1,8 @@
+# MetaOS base system packages (Arch)
+base
+linux
+linux-firmware
+networkmanager
+sudo
+base-devel
+git
