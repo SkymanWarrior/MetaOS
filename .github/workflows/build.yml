@@ -13,3 +13,7 @@ jobs:
         run: make
       - name: Run
         run: ./metaos
+      - name: Test help
+        run: ./metaos --help
+      - name: Test version
+        run: ./metaos --version
