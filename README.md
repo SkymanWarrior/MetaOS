@@ -4,12 +4,12 @@
 
 ## Even on Venus, they use MetaOS
 
-An Arch-based Linux distribution written in Rust, with a COSMIC-inspired look and KDE Plasma-style settings.
+An Arch-based Linux distribution with a core written in C, system tools planned in Rust, a COSMIC-inspired look, and KDE Plasma-style settings.
 
 
 ## Features
 - Arch Linux base
-- System tools written in Rust
+- System tools planned in Rust
 - COSMIC-inspired desktop
 - KDE Plasma-style settings
 ## Build
