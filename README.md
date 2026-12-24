@@ -1,3 +1,5 @@
+<p align="center"><img src="IMG-20261224-WA0038.webp" width="400"></p>
+
 # MetaOS
 
 ## Even on Venus, they use MetaOS
