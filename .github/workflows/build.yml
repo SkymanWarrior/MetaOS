@@ -17,5 +17,5 @@ jobs:
         run: ./metaos --help
       - name: Test version
         run: ./metaos --version
-              - name: Show packages
-                      run: cat packages/base.txt packages/desktop.txt
+      - name: Show packages
+        run: cat packages/base.txt packages/desktop.txt
