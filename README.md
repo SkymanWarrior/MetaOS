@@ -2,12 +2,12 @@
 
 ## Even on Venus, they use MetaOS
 
-Arch tabanlı, Rust ile yazılmış, COSMIC görünümlü ve KDE Plasma tarzı ayarlara sahip Linux dağıtımı.
+An Arch-based Linux distribution written in Rust, with a COSMIC-inspired look and KDE Plasma-style settings.
 
-Hindu ineği kadar sakin, Venüs kadar havalı.
+As calm as a sacred cow, as cool as Venus.
 
-## Özellikler
-- Arch Linux tabanı
-- Rust ile yazılmış sistem araçları
-- COSMIC görünümlü masaüstü
-- KDE Plasma tarzı ayarlar
+## Features
+- Arch Linux base
+- System tools written in Rust
+- COSMIC-inspired desktop
+- KDE Plasma-style settings
