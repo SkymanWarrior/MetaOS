@@ -6,7 +6,6 @@
 
 An Arch-based Linux distribution written in Rust, with a COSMIC-inspired look and KDE Plasma-style settings.
 
-As calm as a sacred cow, as cool as Venus.
 
 ## Features
 - Arch Linux base
@@ -22,3 +21,6 @@ make
 ## Status
 
 Early development. The core C program builds and runs in CI; distro tooling is next.
+## Disclaimer
+
+MetaOS is an independent hobby project and is not affiliated with, endorsed by, or sponsored by Meta Platforms, Inc.
