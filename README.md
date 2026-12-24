@@ -13,3 +13,12 @@ As calm as a sacred cow, as cool as Venus.
 - System tools written in Rust
 - COSMIC-inspired desktop
 - KDE Plasma-style settings
+## Build
+```sh
+make
+./metaos 
+```
+
+## Status
+
+Early development. The core C program builds and runs in CI; distro tooling is next.
